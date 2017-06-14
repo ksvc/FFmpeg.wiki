@@ -31,3 +31,12 @@ git format-patch HEAD^
 
 **0001-The-RTMP-protocol-extensions-for-H.265-HEVC.patch**
 
+### 4. patch说明
+涉及的改动包括：
+* libavform/flv.h
+* libavform/flvenc.c
+* libavform/flvdec.c
+
+在关于H.264的分支判断处，加入了HEVC判断。具体协议说明请见[wiki](https://github.com/ksvc/FFmpeg/wiki)
+
+
