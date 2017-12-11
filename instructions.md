@@ -23,7 +23,7 @@ git reset --hard origin/release/3.2
 * 3.4 [patch](https://github.com/ksvc/FFmpeg/commit/e40fcb1113cb1c93c48b8ef74b8aec6437f23d84.patch)
 
 ### 3. 获取patch
-1. 从以上分支后的链接,另存为
+1. 在以上分支后的链接上点击右键,选择"另存为"(Save Link As...)
 2. 按照如下命令获取
 ```
 cd FFmpeg
