@@ -14,7 +14,7 @@ git reset --hard origin/release/3.4
         --disable-demuxers --enable-demuxer=aac --enable-demuxer=mov --enable-demuxer=mpegts --enable-demuxer=flv --enable-demuxer=h264 --enable-demuxer=hevc --enable-demuxer=hls  \
         --disable-muxers --enable-muxer=h264  --enable-muxer=flv --enable-muxer=f4v  --enable-muxer=mp4 \
         --disable-doc
-make j8
+make -j8
 ```
 开启libx264/libx265编码。这里使用的是libx265推流，如果需要ksc265，请联系商务。
 ### 推拉流
